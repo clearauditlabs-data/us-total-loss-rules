@@ -2,8 +2,8 @@
 
 Structured tabular dataset of US state auto total-loss statutory thresholds, sales-tax reimbursement rules, and diminished value filing windows across all 50 states and the District of Columbia (51 jurisdictions).
 
-- Canonical dataset hub: https://vinspecaudit.com/guides/2026-total-loss-and-diminished-value-underpayment-study
-- Direct CSV source: https://vinspecaudit.com/data/us-50-state-total-loss-sales-tax-and-dv-rules.csv
+- Canonical dataset hub: [https://vinspecaudit.com/guides/2026-total-loss-and-diminished-value-underpayment-study](https://vinspecaudit.com/guides/2026-total-loss-and-diminished-value-underpayment-study)
+- Direct CSV source: [https://vinspecaudit.com/data/us-50-state-total-loss-sales-tax-and-dv-rules.csv](https://vinspecaudit.com/data/us-50-state-total-loss-sales-tax-and-dv-rules.csv)
 - License: CC-BY-4.0
 - Last verified: 2026-12-28
 
