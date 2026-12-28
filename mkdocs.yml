@@ -1,6 +1,6 @@
 site_name: US 50-State Auto Total-Loss & Diminished Value Rules (2026)
 site_url: https://vinspecaudit.com/guides/2026-total-loss-and-diminished-value-underpayment-study
-docs_dir: .
+docs_dir: docs
 theme:
   name: readthedocs
 nav:
