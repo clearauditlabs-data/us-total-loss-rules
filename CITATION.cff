@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "US 50-State Auto Total-Loss & Diminished Value Rules Dataset (2026)"
+authors:
+  - name: "Clear Audit Labs Open Data"
+    email: "research@clearauditlabs.com"
+version: "2026.12"
+date-released: 2026-12-28
+license: CC-BY-4.0
+url: "https://vinspecaudit.com/guides/2026-total-loss-and-diminished-value-underpayment-study"

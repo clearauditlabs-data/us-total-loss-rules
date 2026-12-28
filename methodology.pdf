@@ -1,0 +1,41 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Annots [7 0 R 8 0 R] >> endobj
+4 0 obj << /Length 1250 >> stream
+BT
+/F1 18 Tf 54 740 Td (US 50-State Auto Total-Loss & Diminished Value Rules Dataset \(2026\)) Tj
+/F2 11 Tf 0 -22 Td (Structured state thresholds, sales-tax reimbursement rules, and diminished value statutes) Tj
+/F2 10 Tf 0 -22 Td (Publisher: Clear Audit Labs Open Data | License: CC-BY-4.0 | Version: 2026.12) Tj
+0 -26 Td /F1 12 Tf (Methodology & Coverage) Tj
+/F2 10 Tf
+0 -18 Td (- Covers all 50 US states plus the District of Columbia \(51 jurisdictions\).) Tj
+0 -18 Td (- Includes statutory total-loss percentage thresholds vs. Total Loss Formula \(TLF\) states.) Tj
+0 -18 Td (- Documents sales-tax and title/registration fee reimbursement requirements.) Tj
+0 -18 Td (- Lists diminished value filing windows and primary statutory references.) Tj
+0 -18 Td (- Updated and verified December 2026 under CC-BY-4.0 open data license.) Tj
+0 -28 Td /F1 12 Tf (Canonical Source & Live Reference Links) Tj
+0 -18 Td /F2 10 Tf (Interactive Reference Hub: https://vinspecaudit.com/guides/2026-total-loss-and-diminished-value-underpayment-study) Tj
+0 -18 Td (Direct Open CSV Download: https://vinspecaudit.com/data/us-50-state-total-loss-sales-tax-and-dv-rules.csv) Tj
+0 -24 Td (Contact: research@clearauditlabs.com | Attribution: Clear Audit Labs (2026)) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+7 0 obj << /Type /Annot /Subtype /Link /Rect [54 530 560 550] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://vinspecaudit.com/guides/2026-total-loss-and-diminished-value-underpayment-study) >> >> endobj
+8 0 obj << /Type /Annot /Subtype /Link /Rect [54 510 560 530] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://vinspecaudit.com/data/us-50-state-total-loss-sales-tax-and-dv-rules.csv) >> >> endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000273 00000 n 
+0000001575 00000 n 
+0000001650 00000 n 
+0000001720 00000 n 
+0000001934 00000 n 
+trailer << /Size 9 /Root 1 0 R >>
+startxref
+2140
+%%EOF
